@@ -1,4 +1,4 @@
-### `@BotText`
+## `@BotText`
 
 Обрабатывает текстовые сообщения:
 
@@ -37,7 +37,7 @@ public class MessageService {
 Стандартное значение нужно для того чтобы указать библиотеке какой метод будет использоваться при первом обращении пользователя к боту.
 
 ---
-### `@BotCallBack`
+## `@BotCallBack`
 
 Обработка callback-запросов:
 
@@ -54,7 +54,7 @@ public void handleCallback(Update update) { }
     
 - **`order`** — Порядок выполнения.
 ---
-### `@BotDocument`
+## `@BotDocument`
 
 Обработка документов:
 
@@ -70,7 +70,7 @@ public void handleDocument(Update update) { }
 - **`fileNameRegex`** — Regex имя файла.
 - **`order`** — Порядок выполнения.
 ---
-### `@BotVoice`
+## `@BotVoice`
 
 Обработка голосовых:
 
@@ -105,7 +105,7 @@ public void handleVoice(Update update, String transcribedText) { }
 Таким образом, в зависимости от значения `textInterpreter`, обработчик либо работает с `Update`, либо также получает текстовую интерпретацию голосового сообщения.
 
 ---
-### `@BotMedia`
+## `@BotMedia`
 
 Обработка медиафайлов:
 
@@ -120,7 +120,7 @@ public void handleMedia(Update update) { }
 
 - **`order`** — Порядок выполнения.
 ---
-### `@BotPhoto`
+## `@BotPhoto`
 
 Более точная обработка изображений с фильтрами:
 
@@ -143,7 +143,7 @@ public void handlePhoto(Update update) { }
     
 - **`format`** — Формат изображения.
 ---
-### `@BotLocation`
+## `@BotLocation`
 
 Обработка геометок с фильтрацией:
 
@@ -171,7 +171,7 @@ public void handleLocation(Update update) { }
 * **`order`** — Приоритет обработчика. Меньшее значение — выше приоритет.
 
 ---
-### `@BotScheduled`
+## `@BotScheduled`
 
 Аннотация `@BotScheduled` используется для планирования задач, которые будут выполняться по расписанию, с учетом роли пользователя, для которого они актуальны. Вот как это работает:
 
@@ -208,7 +208,7 @@ public void scheduledMessage(Set<Long> selectedUserIds) {
     
 
 ---
-### `@RoleBasedAccess`
+## `@RoleBasedAccess`
 
 Ограничивает доступ к обработчику по ролям:
 
