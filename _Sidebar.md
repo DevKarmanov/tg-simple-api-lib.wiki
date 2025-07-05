@@ -17,7 +17,7 @@
 ## Менеджер состояний
 - [Основные методы](Manager)
 - [Слушатели](Manager#интерфейсы-слушателей)
-- [UserContext и состояния](Manager#менеджер-состояний-StateManager)
+- [UserContext и состояния](Manager#пример-использования-UserContext)
 
 ## Уведомители
 - [Общий обзор](Default-Notifiers)
