@@ -4,20 +4,20 @@
 - [Как начать работу](Quick-Start)
 
 ## Аннотации
-- [Текстовые сообщения (@BotText)](Annotations#ботекст)
-- [Callback-запросы (@BotCallBack)](Annotations#ботcallback)
-- [Документы (@BotDocument)](Annotations#ботdocument)
-- [Голосовые (@BotVoice)](Annotations#ботvoice)
-- [Медиафайлы (@BotMedia)](Annotations#ботmedia)
-- [Фото (@BotPhoto)](Annotations#ботphoto)
-- [Геолокация (@BotLocation)](Annotations#ботlocation)
-- [Планировщик (@BotScheduled)](Annotations#ботscheduled)
-- [Ограничение по ролям (@RoleBasedAccess)](Annotations#rolebasedaccess)
+- [Текстовые сообщения (@BotText)](Annotations#BotText)
+- [Callback-запросы (@BotCallBack)](Annotations#BotCallBack)
+- [Документы (@BotDocument)](Annotations#BotDocument)
+- [Голосовые (@BotVoice)](Annotations#BotVoice)
+- [Медиафайлы (@BotMedia)](Annotations#BotMedia)
+- [Фото (@BotPhoto)](Annotations#BotPhoto)
+- [Геолокация (@BotLocation)](Annotations#BotLocation)
+- [Планировщик (@BotScheduled)](Annotations#BotScheduled)
+- [Ограничение по ролям (@RoleBasedAccess)](Annotations#RoleBasedAccess)
 
 ## Менеджер состояний
-- [Основные методы](State-Manager)
-- [Слушатели](State-Manager#слушатели)
-- [UserContext и состояния](State-Manager#состояния-userstate)
+- [Основные методы](State-Manager#методы)
+- [Слушатели](State-Manager#интерфейсы-слушателей)
+- [UserContext и состояния](State-Manager#менеджер-состояний-StateManager)
 
 ## Уведомители
 - [Общий обзор](Notifiers)
