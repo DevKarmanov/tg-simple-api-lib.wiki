@@ -10,6 +10,6 @@
 - Поддержка ролей, Webhook и LongPolling
 - Расширяемая архитектура
 
-👉 Начни с [Быстрого старта](Quick-Start)
+👉 Начни с [Быстрого старта](Quick Start)
 
 📦 Для IntelliJ IDEA доступен [официальный плагин](https://github.com/DevKarmanov/tg-simple-api-intellij-plugin)
