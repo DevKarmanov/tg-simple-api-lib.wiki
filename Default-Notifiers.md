@@ -1,80 +1,66 @@
-В библиотеке предусмотрен набор стандартных уведомителей (`Notifier`), которые автоматически отправляют сообщения пользователю в различных ситуациях. Все они реализуют отдельные интерфейсы и по умолчанию используют бин `Notifier`, через который происходит отправка сообщений.
+# Уведомители (Notifiers)
 
-Каждый уведомитель можно переопределить, создав собственный бин соответствующего интерфейса.
+Библиотека `tg-simple-api` содержит встроенные уведомители, которые автоматически реагируют на действия пользователя и отправляют сообщения в Telegram. Каждый из них реализует отдельный интерфейс, и их можно переопределить, создав свой бин.
+
+> 💡 Все уведомители используют `@Autowired(required = false)`, поэтому замена дефолтной реализации не вызывает конфликтов.
 
 ---
 
-### `DefaultAccessDeniedNotifier`
+## Уведомление об отказе в доступе
 
-**Назначение:** уведомляет пользователя об отсутствии прав на выполнение команды.
-**Формат сообщения:**
+**Интерфейс:** `AccessDeniedNotifier`
 
 ```
 ❌ You do not have permission to use this command.
 Your current roles: <ROLE_1, ROLE_2>
 ```
 
-**Интерфейс:** `AccessDeniedNotifier`
-
 ---
 
-### `DefaultInitModelMessageNotifier`
+## Уведомление об инициализации модели
 
-**Назначение:** сообщение об инициализации языковой модели.
-**Формат сообщения:**
+**Интерфейс:** `InitModelMessageNotifier`
 
 ```
 🤖 Initializing the language model... Please wait a moment
 ```
 
-**Интерфейс:** `InitModelMessageNotifier`
-
 ---
 
-### `DefaultProcessingMessageNotifier`
+## Уведомление об обработке запроса
 
-**Назначение:** уведомление о том, что запрос обрабатывается (в данный момент используется только во время перевода голоса в текст).
-**Формат сообщения:**
+**Интерфейс:** `ProcessingMessageNotifier`
 
 ```
 ⏳ Please wait... Your request is being processed.
 ```
 
-**Интерфейс:** `ProcessingMessageNotifier`
-
 ---
 
-### `DefaultExceptionFoundRelevantModelNotifier`
+## Ошибка при выборе модели
 
-**Назначение:** сообщает о том, что не удалось найти подходящую языковую модель.
-**Формат сообщения:**
+**Интерфейс:** `ExceptionFoundRelevantModelNotifier`
 
 ```
 ⚠️ An error occurred while trying to find a relevant model. Please try again later.
 ```
 
-**Интерфейс:** `ExceptionFoundRelevantModelNotifier`
-
 ---
 
-### `DefaultUnexpectedActionNotifier`
+## Неожиданное действие пользователя
 
-**Назначение:** уведомляет пользователя о неожиданном действии (не соответствует текущему состоянию).
-**Формат сообщения:**
+**Интерфейс:** `UnexpectedActionNotifier`
 
 ```
 ⚠️ I wasn't expecting that action.
 Your current state: <STATE_1, STATE_2>
 ```
 
-**Интерфейс:** `UnexpectedActionNotifier`
-
 ---
 
-### `DefaultVoiceRegexFailedNotify`
+## Несовпадение с regex в голосовом сообщении
 
-**Назначение:** уведомляет пользователя, если распознанный голосовой текст не соответствует ожидаемому шаблону (`regex`).
-**Формат сообщения:**
+**Интерфейс:** `VoiceRegexFailedNotify`
 
 ```
 ⚠️ Sorry, I couldn't recognize your voice message as a valid command.
@@ -83,22 +69,12 @@ Your current state: <STATE_1, STATE_2>
 🧪 Expected to match: `<regex>`
 ```
 
-**Интерфейс:** `VoiceRegexFailedNotify`
-
 ---
 
-### `DefaultNotifier`
+## Универсальный отправщик сообщений
 
-**Назначение:** универсальный отправщик сообщений в Telegram, используется всеми `Notifier`-классами.
 **Интерфейс:** `Notifier`
-**Метод:**
 
 ```java
 void sendMessage(Long chatId, String text);
 ```
-
----
-
-> 💡 Все уведомители используют `@Autowired(required = false)`, поэтому вы можете легко переопределить поведение, создав свой бин нужного интерфейса.
-
----
