@@ -4,7 +4,7 @@
 
 ---
 
-### 🔐 `DefaultAccessDeniedNotifier`
+### `DefaultAccessDeniedNotifier`
 
 **Назначение:** уведомляет пользователя об отсутствии прав на выполнение команды.
 **Формат сообщения:**
@@ -18,7 +18,7 @@ Your current roles: <ROLE_1, ROLE_2>
 
 ---
 
-### 🤖 `DefaultInitModelMessageNotifier`
+### `DefaultInitModelMessageNotifier`
 
 **Назначение:** сообщение об инициализации языковой модели.
 **Формат сообщения:**
@@ -31,7 +31,7 @@ Your current roles: <ROLE_1, ROLE_2>
 
 ---
 
-### ⏳ `DefaultProcessingMessageNotifier`
+### `DefaultProcessingMessageNotifier`
 
 **Назначение:** уведомление о том, что запрос обрабатывается (в данный момент используется только во время перевода голоса в текст).
 **Формат сообщения:**
@@ -44,7 +44,7 @@ Your current roles: <ROLE_1, ROLE_2>
 
 ---
 
-### ⚠️ `DefaultExceptionFoundRelevantModelNotifier`
+### `DefaultExceptionFoundRelevantModelNotifier`
 
 **Назначение:** сообщает о том, что не удалось найти подходящую языковую модель.
 **Формат сообщения:**
@@ -57,7 +57,7 @@ Your current roles: <ROLE_1, ROLE_2>
 
 ---
 
-### ❗ `DefaultUnexpectedActionNotifier`
+### `DefaultUnexpectedActionNotifier`
 
 **Назначение:** уведомляет пользователя о неожиданном действии (не соответствует текущему состоянию).
 **Формат сообщения:**
@@ -71,7 +71,7 @@ Your current state: <STATE_1, STATE_2>
 
 ---
 
-### 🧪 `DefaultVoiceRegexFailedNotify`
+### `DefaultVoiceRegexFailedNotify`
 
 **Назначение:** уведомляет пользователя, если распознанный голосовой текст не соответствует ожидаемому шаблону (`regex`).
 **Формат сообщения:**
@@ -87,7 +87,7 @@ Your current state: <STATE_1, STATE_2>
 
 ---
 
-### 🧩 `DefaultNotifier`
+### `DefaultNotifier`
 
 **Назначение:** универсальный отправщик сообщений в Telegram, используется всеми `Notifier`-классами.
 **Интерфейс:** `Notifier`
