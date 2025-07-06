@@ -82,4 +82,5 @@ manager.setNextStep(userId, DefaultUserContext.builder()
 - **AWAITING_CALLBACK** — Ожидание callback-запроса.
 - **AWAITING_PHOTO** — Ожидание фотографии.
 - **AWAITING_MEDIA** — Ожидание других медиафайлов (например, видео, аудио).
+- **AWAITING_LOCATION** - Ожидание геометки.
  
