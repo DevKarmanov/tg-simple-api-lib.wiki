@@ -79,7 +79,7 @@ public void handleDocument(Update update) { }
 ### Обработчик голосовых сообщений
 
 ```java
-@BotMedia(actionName = "voice_wait")
+@BotVoice(actionName = "voice_wait")
 public void handleVoice(Update update) { }
 ```
 
@@ -98,7 +98,7 @@ public void handleVoice(Update update) { }
 Если **`textInterpreter = true`**, метод `handleVoice` **должен принимать дополнительный аргумент** `String`, содержащий расшифрованный текст голосового сообщения.
 
 ```java
-@BotMedia(actionName = "voice_wait")
+@BotVoice(actionName = "voice_wait", textInterpreter = true)
 public void handleVoice(Update update, String transcribedText) { }
 ```
 
